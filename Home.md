@@ -116,7 +116,9 @@ A subscription is a rule that allows an entity to request access to a publishing
 In the OAuth2 model this is the set of scopes that a client is allowed to request access tokens for.
 
 ### Shadow
-TODO
+`Endpoint: /shadows`
+
+A shadow is a kind of proxy entity that holds grants which is inherited to the entities bound to the shadow. In an access model this is often referred to as a role.
 
 ## Endpoints
 TODO
