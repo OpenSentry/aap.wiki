@@ -109,7 +109,11 @@ A grant is a rule rule that allows an entity access to a resource on a resource 
 A publishing is a rule that exposes a scope for a resource provider. A publishing allows the resource provider to define meaning to the scope. Aka. the same scope can be used by different resource providers, but may mean different things in the context of the resource provider.
 
 ### Subscription
-TODO
+`Endpoint: /subscriptions`
+
+A subscription is a rule that allows an entity to request access to a publishing.
+
+In the OAuth2 model this is the set of scopes a client is allowed to request access token for.
 
 ### Shadow
 TODO
