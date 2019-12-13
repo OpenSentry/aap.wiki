@@ -81,4 +81,17 @@ Content-Type: application/json
 
 ## Concepts
 
+### Entity
+TODO
+
+### Scope
+TODO
+
 ### Consent
+TODO
+
+### Grant
+TODO
+
+## Authorize an Entity
+TODO
