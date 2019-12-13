@@ -106,7 +106,7 @@ A grant is a rule rule that allows an entity access to a resource on a resource 
 ### Publishing
 `Endpoint: /publishing`
 
-A publishing is a rule that exposes a scope for a resource provider it also allows the resource provider to define meaning to the scope. Aka. a the same scope can be used by different resource providers, but may mean different things in the context of the resource provider.
+A publishing is a rule that exposes a scope for a resource provider. A publishing allows the resource provider to define meaning to the scope. Aka. the same scope can be used by different resource providers, but may mean different things in the context of the resource provider.
 
 ### Subscription
 TODO
