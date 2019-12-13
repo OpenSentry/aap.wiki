@@ -98,6 +98,16 @@ In the OAuth2 model this is the scope.
 
 A consent is a rule that allows an entity access on behalf of another entity. This does not infer that the entity issuing the consent is actually granted access to the resources it consented to.
 
+```json
+{
+  "id": {
+    "type": "string",    
+    "description": "A globally unique identifier.",
+    "validate": "uuid"
+  }
+}
+```
+
 ### Grant
 `Endpoint: /grants`
 
