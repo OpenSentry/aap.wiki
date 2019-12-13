@@ -111,7 +111,7 @@ A publishing is a rule that exposes a scope for a resource provider. A publishin
 ### Subscription
 `Endpoint: /subscriptions`
 
-A subscription is a rule that allows an entity to request access to a publishing.
+A subscription is a rule that allows an entity to request access to a publishing. In an access model this can be used to limit what entities are allowed to request access to resources.
 
 In the OAuth2 model this is the set of scopes that a client is allowed to request access tokens for.
 
