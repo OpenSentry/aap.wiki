@@ -93,5 +93,14 @@ TODO
 ### Grant
 TODO
 
+### Publishing
+TODO
+
+### Subscription
+TODO
+
+### Shadow
+TODO
+
 ## Authorize an Entity
 TODO
