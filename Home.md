@@ -94,10 +94,14 @@ A scope is a string which is exposed publicly to form the interface for access a
 In the OAuth2 model this is the scope.
 
 ### Consent
-TODO
+`Endpoint: /consents`
+
+A consent is a rule that allows an entity access on behalf of another entity. This does not infer that the entity issuing the consent is actually granted access to the resources it consented to.
 
 ### Grant
-TODO
+`Endpoint: /grants`
+
+A grant is a rule rule that allows an entity access to a resource on a resource provider. This is the actual access control model.
 
 ### Publishing
 TODO
