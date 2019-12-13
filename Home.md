@@ -84,7 +84,7 @@ Content-Type: application/json
 ### Entity
 `Endpoint: /entities`
 
-An entity is a representation of a human, an application or anything that needs to be uniquely authorized in a system.
+An entity is a representation of a human, an application or anything that needs to be uniquely identified within a system.
 
 ### Scope
 TODO
