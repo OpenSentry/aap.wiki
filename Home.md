@@ -30,6 +30,8 @@ Table of Contents
     * [POST /publishings](#post-publishings)
     * [GET /publishings](#get-publishings)
     * [DELETE /publishings](#delete-publishings) (TODO)
+    * [POST /scopes](#post-scopes)
+    * [GET /scopes](#get-scopes)
 
 ## Usage
 
