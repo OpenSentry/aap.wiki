@@ -24,10 +24,12 @@ Table of Contents
     * [GET /consents/authorize](#get-consentsauthorize)
     * [POST /consents/authorize](#post-consentsauthorize)
     * [POST /consents/reject](#post-consentsreject)
-
     * [POST /grants](#post-grants)
     * [GET /grants](#get-grants)
     * [DELETE /grants](#delete-grants)
+    * [POST /publishings](#post-publishings)
+    * [GET /publishings](#get-publishings)
+    * [DELETE /publishings](#delete-publishings) (TODO)
 
 ## Usage
 
