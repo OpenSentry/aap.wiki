@@ -17,6 +17,7 @@ Table of Contents
     * [POST /entities](#post-entities)
     * [GET /entities](#get-entities) (TODO)
     * [DELETE /entities](#delete-entities) (TODO)
+    * [GET /entities/judge](#get-entitiesjudge)
     * [POST /consents](#post-consents)
     * [GET /consents](#get-consents)
     * [DELETE /consents](#delete-consents)
