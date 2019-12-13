@@ -113,7 +113,7 @@ A publishing is a rule that exposes a scope for a resource provider. A publishin
 
 A subscription is a rule that allows an entity to request access to a publishing.
 
-In the OAuth2 model this is the set of scopes a client is allowed to request access token for.
+In the OAuth2 model this is the set of scopes that a client is allowed to request access tokens for.
 
 ### Shadow
 TODO
