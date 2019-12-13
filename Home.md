@@ -145,6 +145,7 @@ TODO
 ### GET /entities/judge
 Judge an entity. Requires scope `aap:read:entities:judge`.
 
+#### Input
 ```json
 {
   "access_token": {
@@ -169,6 +170,9 @@ Judge an entity. Requires scope `aap:read:entities:judge`.
   }
 }
 ```
+
+#### Output
+TODO
 
 ### POST /consents
 TODO
