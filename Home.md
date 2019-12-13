@@ -151,19 +151,19 @@ TODO
     "description": "The access token performing a function.",
     "validate": "required"
   },
-  "publisher_id" : {
+  "publisher_id": {
     "type": "string",
     "description": "The resource provider id publishing the function.",
     "validate": "required, uuid"
   },
-  "scope" : {
+  "scope": {
     "type": "string",
     "description": "The scope protecting the function.",
     "validate": "required"
   },
-  "owners" : {
+  "owners": {
     "type": "array of string",
-    "description: "List of owners of the data the function operates on.",
+    "description": "List of owners of the data the function operates on.",
     "validate": "optional, uuid"
   }
 }
