@@ -118,7 +118,7 @@ In the OAuth2 model this is the set of scopes that a client is allowed to reques
 ### Shadow
 `Endpoint: /shadows`
 
-A shadow is a kind of proxy entity that holds grants which is given to entities that a granted the shadow. In an access model this is often referred to as a role.
+A shadow is a kind of proxy entity that holds grants which is given to entities that are granted the shadow. In an access model this is often referred to as a role.
 
 ## Endpoints
 TODO
