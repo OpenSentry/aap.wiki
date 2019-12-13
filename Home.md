@@ -35,6 +35,9 @@ Table of Contents
     * [POST /subscriptions](#post-subscriptions)
     * [GET /subscriptions](#get-subscriptions)
     * [DELETE /subscriptions](#delete-subscriptions) (TODO)
+    * [POST /shadows](#post-shadows)
+    * [GET /shadows](#get-shadows)
+    * [DELETE /shadows](#delete-shadows) 
 
 ## Usage
 
