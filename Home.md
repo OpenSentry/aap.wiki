@@ -25,6 +25,10 @@ Table of Contents
     * [POST /consents/authorize](#post-consentsauthorize)
     * [POST /consents/reject](#post-consentsreject)
 
+    * [POST /grants](#post-grants)
+    * [GET /grants](#get-grants)
+    * [DELETE /grants](#delete-grants)
+
 ## Usage
 
 The functions in this REST API is using HTTP method POST to allow for a uniform interface on all endpoints and overcome the inconsistencies in HTTP GET vs POST. To use a GET, POST, PUT or DELETE you must set the X-HTTP-METHOD-OVERRIDE header.
