@@ -82,7 +82,9 @@ Content-Type: application/json
 ## Concepts
 
 ### Entity
-TODO
+`Endpoint: /entities`
+
+An entity is a representation of a human, an application or anything that needs to be uniquely authorized in a system.
 
 ### Scope
 TODO
