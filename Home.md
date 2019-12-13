@@ -9,8 +9,17 @@ Table of Contents
     * [Entity](#entity)
     * [Scope](#scope)
     * [Consent](#consent)
-  * [Endpoints](#endpoints)        
+    * [Grant](#grant)
+    * [Subscription](#subscription)
+    * [Publishing](#publishing)
+    * [Shadow](#shadow)
+  * [Endpoints](#endpoints)     
+    * [POST /consents](#post-consents)
     * [GET /consents](#get-consents)
+    * [DELETE /consents](#delete-consents)
+    * [GET /consents/authorize](#get-consentsauthorize)
+    * [POST /consents/authorize](#post-consentsauthorize)
+    * [POST /consents/reject](#post-consentsreject)
 
 ## Usage
 
