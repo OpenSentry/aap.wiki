@@ -15,6 +15,8 @@ Table of Contents
     * [Shadow](#shadow)
   * [Endpoints](#endpoints)     
     * [POST /entities](#post-entities)
+    * [GET /entities](#get-entities) (TODO)
+    * [DELETE /entities](#delete-entities) (TODO)
     * [POST /consents](#post-consents)
     * [GET /consents](#get-consents)
     * [DELETE /consents](#delete-consents)
