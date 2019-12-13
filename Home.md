@@ -143,7 +143,31 @@ TODO
 TODO
 
 ### GET /entities/judge
-TODO
+
+```json
+{
+  "access_token": {
+    "type": "string",
+    "description": "The access token performing a function.",
+    "validate": "required"
+  },
+  "publisher_id" : {
+    "type": "string",
+    "description": "The resource provider id publishing the function.",
+    "validate": "required, uuid"
+  },
+  "scope" : {
+    "type": "string",
+    "description": "The scope protecting the function.",
+    "validate": "required"
+  },
+  "owners" : {
+    "type": "array of string",
+    "description: "The list of owners the grant needs to be on behalf of.",
+    "validate": "optional, uuid"
+  }
+}
+```
 
 ### POST /consents
 TODO
