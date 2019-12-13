@@ -102,5 +102,79 @@ TODO
 ### Shadow
 TODO
 
+## Endpoints
+TODO
+
+### POST /entities
+TODO
+
+### GET /entities
+TODO
+
+### DELETE /entities
+TODO
+
+### GET /entities/judge
+TODO
+
+### POST /consents
+TODO
+
+### GET /consents
+TODO
+
+### DELETE /consents
+TODO
+
+### GET /consents/authorize
+TODO
+
+### POST /consents/authorize
+TODO
+
+### POST /consents/reject
+TODO
+
+### POST /grants
+TODO
+
+### GET /grants
+TODO
+
+### DELETE /grants
+TODO
+
+### POST /publishings
+TODO
+
+### GET /publishings
+TODO
+
+### DELETE /publishings
+TODO
+
+### POST /scopes
+TODO
+
+### GET /scopes
+TODO
+
+### POST /subscriptions
+TODO
+
+### GET /subscriptions
+TODO
+
+### DELETE /subscriptions
+TODO
+
+### POST /shadows
+TODO
+### GET /shadows
+TODO
+
+### DELETE /shadows
+TODO
+
 ## Authorize an Entity
 TODO
