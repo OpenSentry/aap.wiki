@@ -6,6 +6,8 @@ Table of Contents
   * [Usage](#usage)
   * [Structure of Input and Output](#structure-of-input-and-output)
   * [Concepts](#concepts)
+    * [Entity](#entity)
+    * [Scope](#scope)
     * [Consent](#consent)
   * [Endpoints](#endpoints)        
     * [GET /consents](#get-consents)
