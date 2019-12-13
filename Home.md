@@ -87,7 +87,11 @@ Content-Type: application/json
 An entity is a representation of a human, an application or anything that needs to be uniquely identified within a system.
 
 ### Scope
-TODO
+`Endpoint: /scopes`
+
+A scope is a string which is exposed publicly to form the interface for access and authorization requests and requirements.
+
+In the OAuth2 model this is the scope.
 
 ### Consent
 TODO
