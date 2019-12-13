@@ -38,6 +38,7 @@ Table of Contents
     * [POST /shadows](#post-shadows)
     * [GET /shadows](#get-shadows)
     * [DELETE /shadows](#delete-shadows) 
+  * [Authorize an Entity](#authorize-an-entity)
 
 ## Usage
 
