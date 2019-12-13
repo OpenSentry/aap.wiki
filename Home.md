@@ -163,7 +163,7 @@ TODO
   },
   "owners" : {
     "type": "array of string",
-    "description: "The list of owners the grant needs to be on behalf of.",
+    "description: "List of owners of the data the function operates on.",
     "validate": "optional, uuid"
   }
 }
