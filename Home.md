@@ -143,6 +143,7 @@ TODO
 TODO
 
 ### GET /entities/judge
+Judge an entity. Requires scope `aap:read:entities:judge`.
 
 ```json
 {
