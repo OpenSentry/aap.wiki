@@ -86,6 +86,16 @@ Content-Type: application/json
 
 An entity is a representation of a human, an application or anything that needs to be uniquely identified within a system.
 
+```json
+{
+  "id": {
+    "type": "string",    
+    "description": "A globally unique identifier.",
+    "validate": "uuid"
+  }
+}
+```
+
 ### Scope
 `Endpoint: /scopes`
 
@@ -97,16 +107,6 @@ In the OAuth2 model this is the scope.
 `Endpoint: /consents`
 
 A consent is a rule that allows an entity access on behalf of another entity. This does not infer that the entity issuing the consent is actually granted access to the resources it consented to.
-
-```json
-{
-  "id": {
-    "type": "string",    
-    "description": "A globally unique identifier.",
-    "validate": "uuid"
-  }
-}
-```
 
 ### Grant
 `Endpoint: /grants`
