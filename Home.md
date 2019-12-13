@@ -103,6 +103,16 @@ A scope is a string which is exposed publicly to form the interface for access a
 
 In the OAuth2 model this is the scope.
 
+```json
+{
+  "name": {
+    "type": "string",    
+    "description": "The scope definition string",
+    "validate": "required"
+  }
+}
+```
+
 ### Consent
 `Endpoint: /consents`
 
