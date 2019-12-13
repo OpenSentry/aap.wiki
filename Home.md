@@ -34,7 +34,7 @@ Table of Contents
     * [GET /scopes](#get-scopes)
     * [POST /subscriptions](#post-subscriptions)
     * [GET /subscriptions](#get-subscriptions)
-    * [DELETE /subscriptions](#delete-subscriptions)
+    * [DELETE /subscriptions](#delete-subscriptions) (TODO)
 
 ## Usage
 
