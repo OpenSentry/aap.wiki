@@ -32,6 +32,9 @@ Table of Contents
     * [DELETE /publishings](#delete-publishings) (TODO)
     * [POST /scopes](#post-scopes)
     * [GET /scopes](#get-scopes)
+    * [POST /subscriptions](#post-subscriptions)
+    * [GET /subscriptions](#get-subscriptions)
+    * [DELETE /subscriptions](#delete-subscriptions)
 
 ## Usage
 
